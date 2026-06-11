@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: svc-2048
+  labels:
+    type: game
+spec:
+  type: LoadBalancer
+  selector:
+    type: game
+  ports:
+  - port: 80
+    targetPort: 80
